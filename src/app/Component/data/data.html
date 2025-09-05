@@ -1,0 +1,45 @@
+<div class="container mt-5">
+   <a href="#" class="text-secondary line my-5 ">about</a>
+   <h1 class="header my-5">Clita incorrupte at vix. Nam te molestie iudicabit erroribus odio.</h1>
+   
+  </div>
+<div class="bimage my-5"></div>
+<div class="container my-5">
+  <h3>this is noiceland.</h3>
+  <p>Vim et dolore eligendi voluptua, qui id unum quas omittantur, at sed justo tation eligendi. Assum accommodare an mei. Sonet propriae partiendo ad vix, ex vis epicuri constituto incorrupte. Ut vim liber recteque eloquentiam, qui te exerci forensibus. Eu pri ullum meliore tincidunt, an ius aeque paulo saperet, eum modus tation an.</p>
+  <p>Vix mandamus deseruisse voluptatibus in. Ei pri epicurei indoctum. Aeterno oportere at his. Nam prompta recteque dissentias id. Aperiam atomorum iudicabit sed id, malis dicit pericula at vis.</p>
+  <p>At sea scripta nostrud facilisis, his at nihil ubique sententiae, aeque menandri urbanitas eu quo. Fastidii qualisque cum id. Tollit convenire adversarium duo te. Te vim dictas virtute iudicabit, tibique omittam cum ut, clita decore lucilius nec ei. Sit facer docendi ex, laoreet deserunt pro eu, eum putent virtute vivendum te. Purto interpretaris signiferumque te eam, at mel saperet voluptua.</p>
+  <a href="#" class="text-dark  my-5">Contact us</a>
+   <hr class="my-5">
+</div>
+
+
+<div class="container row m-auto my-5">
+  <h3 class="my-5">our team</h3>
+  @for (item of element; track $index) {
+    <div class="card col-lg-3 col-md-6 px-2 col-12 border border-0" >
+  <img src={{item.img}} class="card-img-top w-100 h-50" alt="...">
+  <div class="card-body">
+    <h3>{{item.name}}</h3>
+     <h4 class="text-secondary">{{item.text}}</h4>
+     
+    </div>
+</div>
+  }
+   <hr>
+</div>
+
+<div class="container w-75 my-4">
+  <h3>Wanna get in touch?</h3>
+  <p>Vim et dolore eligendi voluptua, qui id unum quas omittantur, at sed justo tation eligendi. Assum accommodare an mei. Sonet propriae partiendo ad vix, ex vis epicuri constituto incorrupte</p>
+   <div class="row">
+    @for (item of element2; track $index) {
+    <div class="col-lg-3 col-md-6 px-2  col-12 border border-0 text-center" >
+      <div class="border border-1 pb-5 border-black h-100">
+      <div class="rounded-circle m-auto my-3 mt-5 p-3 text-light bg-black" style="height: 60px; width: 60px;">{{item.id}}</div>
+      <p class="text-secondary my-2">{{item.name}}</p>
+      <h4 class="my-3">{{item.email}}</h4>
+     </div></div>
+  }
+</div><hr>
+</div>

@@ -1,0 +1,9 @@
+.bimage{
+    background: url(/133997624986231429.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 500px;
+}.header{
+    font-size: 60px;
+}

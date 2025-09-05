@@ -1,0 +1,45 @@
+<nav class="navbar  navbar-dark bg-dark text-light">
+  <div class="container">
+    <div class="my-5">
+      NOICELAND
+      <span class="text-secondary">© 2018 Noiceland™, all rights reserved</span>
+    </div>
+   <hr>
+
+   <div class="row">
+    <div class="col-10">
+     <p class="text-secondary">Categories</p>
+     <div class="row">
+      @for (item of element; track $index) {
+      <div class="col-3">
+        <a href={{item}} class="line pe-auto" ><p class="line text-light">{{item}}</p></a>
+      </div>}
+
+     </div>
+    </div>
+    <div class="col-2">
+      <p class="text-secondary">Subscribe to newsletter</p>
+         <form class="d-flex">
+      <input class="form-control border border-0 rounded-0 w-75" type="search" placeholder="Search" aria-label="Search">
+      <button class="btn btn-outline-light border border-0 rounded-0 bo" type="submit">send</button>
+    </form>
+    </div>
+
+   </div>
+  
+
+
+     <div class="row mb-5 mt-3">
+     <div class="row">
+      @for (item of element2; track $index) {
+      <div class="col-4">
+        <a href={{item.title}} class="line pe-auto" ><p class="line text-secondary">{{item.title}}</p></a>
+        @for (i of item.text; track $index) {
+        <a href={{i}} class="line pe-auto" ><p class="line text-light">{{i}}</p></a>}
+      </div>}
+
+</div>
+  </div>
+
+  </div>
+</nav>

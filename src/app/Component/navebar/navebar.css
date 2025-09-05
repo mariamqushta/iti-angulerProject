@@ -1,0 +1,8 @@
+.item{
+    padding: 5px 0;
+    transition: 0.2s;
+    font-size: 20px;
+}
+.item:hover{
+   border-bottom: 3px solid black;
+}

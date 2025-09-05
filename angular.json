@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "anglarProject": {
+    "Demo2": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -22,6 +22,8 @@
               }
             ],
             "styles": [
+              "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
+              "./node_modules/bootstrap/dist/css/bootstrap.min.css",
               "src/styles.css"
             ]
           },
@@ -53,10 +55,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "anglarProject:build:production"
+              "buildTarget": "Demo2:build:production"
             },
             "development": {
-              "buildTarget": "anglarProject:build:development"
+              "buildTarget": "Demo2:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -81,5 +83,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }
